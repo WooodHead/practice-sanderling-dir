@@ -3,16 +3,23 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Software selection for accounting and bookkeeping practices",
+  "description": "Accounting and bookkeeping practice software procurement directory with live seat-cost estimates and editable workbook",
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5288 --strictPort",
     "build": "NODE_ENV=production vite build",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
     "check": "pnpm test && pnpm build && pnpm typecheck",
-    "preview": "wrangler dev --local --config dist/server/wrangler.json --env \"\" --ip 127.0.0.1 --port 5289 --no-show-interactive-dev-session"
+    "preview:dev": "NODE_ENV=production CLOUDFLARE_ENV=dev vite build --mode dev && wrangler d1 migrations apply DB --config wrangler.jsonc --env dev --local --persist-to \"$PWD/.wrangler/preview\" && wrangler dev --local --config dist/server/wrangler.json --env \"\" --ip 127.0.0.1 --port 5289 --persist-to \"$PWD/.wrangler/preview\" --no-show-interactive-dev-session",
+    "deploy:dev": "NODE_ENV=production CLOUDFLARE_ENV=dev vite build --mode dev && wrangler deploy --config dist/server/wrangler.json --env \"\"",
+    "deploy:prod": "NODE_ENV=production CLOUDFLARE_ENV=prod vite build --mode prod && wrangler deploy --config dist/server/wrangler.json --env \"\"",
+    "verify": "node scripts/run-check.mjs verify",
+    "test:integration": "node scripts/run-check.mjs integration",
+    "seo:submit": "node /root/projects/directory-sites-docs/shared/seo-submit-cli.mjs --host practicesanderling.windseed.app --key ee84aeefab8a171735bab3dae358374f"
   },
   "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.2.5",
+    "@fontsource-variable/manrope": "^5.2.5",
     "@radix-ui/react-slot": "^1.5.4",
     "@tanstack/react-router": "1.153.2",
     "@tanstack/react-start": "1.154.0",
@@ -22,9 +29,7 @@
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remixicon": "^4.9.1",
-    "zod": "^4.3.4",
-    "@fontsource-variable/manrope": "^5.2.5",
-    "@fontsource-variable/dm-sans": "^5.2.5"
+    "zod": "^4.3.4"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "1.17.1",

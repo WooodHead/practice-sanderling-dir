@@ -72,8 +72,15 @@
     "sourceUrl": "https://node8.ai/accounting-tools/practice-management/client-hub/",
     "officialTitle": "Client Hub",
     "checkedAt": "2026-12-20",
-    "pricingUrl": "https://clienthub.app/pricing",
-    "verifiedPrice": null
+    "pricingUrl": "https://www.clienthub.app/pricing",
+    "verifiedPrice": {
+      "plan": "Practice Manager (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://www.clienthub.app/pricing",
+      "kind": "per-seat",
+      "amount": 59,
+      "tiers": []
+    }
   },
   {
     "slug": "double",
@@ -94,8 +101,15 @@
     "sourceUrl": "https://node8.ai/accounting-tools/practice-management/firm360/",
     "officialTitle": "Accounting Practice Management Software | Firm360",
     "checkedAt": "2026-12-20",
-    "pricingUrl": "https://www.myfirm360.com/pricing",
-    "verifiedPrice": null
+    "pricingUrl": "https://www.myfirm360.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Standard (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://www.myfirm360.com/pricing/",
+      "kind": "per-seat",
+      "amount": 79,
+      "tiers": []
+    }
   },
   {
     "slug": "jetpack-workflow",
@@ -465,8 +479,16 @@
     "sourceUrl": "https://node8.ai/accounting-tools/general-ledger/xero/",
     "officialTitle": "Accounting Software for Small Businesses | Xero US",
     "checkedAt": "2026-12-20",
-    "pricingUrl": "https://www.xero.com/us/pricing/",
-    "verifiedPrice": null
+    "pricingUrl": "https://www.xero.com/us/pricing-plans/",
+    "verifiedPrice": {
+      "plan": "Established (regular)",
+      "annualBilling": false,
+      "sourceUrl": "https://www.xero.com/us/pricing-plans/",
+      "kind": "flat-monthly",
+      "amount": 97,
+      "tiers": [],
+      "unitNote": "org / mo"
+    }
   },
   {
     "slug": "zoho-books",
@@ -554,7 +576,15 @@
     "officialTitle": "Wave: Small Business Accounting & Invoicing Software",
     "checkedAt": "2026-12-20",
     "pricingUrl": "https://www.waveapps.com/pricing",
-    "verifiedPrice": null
+    "verifiedPrice": {
+      "plan": "Pro",
+      "annualBilling": false,
+      "sourceUrl": "https://www.waveapps.com/pricing",
+      "kind": "flat-monthly",
+      "amount": 19,
+      "tiers": [],
+      "unitNote": "flat / mo"
+    }
   },
   {
     "slug": "accruer",
@@ -587,7 +617,15 @@
     "officialTitle": "AI Accounting Software and Managed Bookkeeping | Xenett",
     "checkedAt": "2026-12-20",
     "pricingUrl": "https://www.xenett.com/pricing",
-    "verifiedPrice": null
+    "verifiedPrice": {
+      "plan": "Automate + Workflow",
+      "annualBilling": false,
+      "sourceUrl": "https://www.xenett.com/pricing",
+      "kind": "per-client",
+      "amount": 10,
+      "tiers": [],
+      "unitNote": "client / mo"
+    }
   },
   {
     "slug": "intuit-accountant-suite",
@@ -620,7 +658,15 @@
     "officialTitle": "Get Paid on Autopilot | Anchor",
     "checkedAt": "2026-12-20",
     "pricingUrl": "https://www.sayanchor.com/pricing",
-    "verifiedPrice": null
+    "verifiedPrice": {
+      "plan": "Pay per payment ($5/tx)",
+      "annualBilling": false,
+      "sourceUrl": "https://www.sayanchor.com/pricing",
+      "kind": "per-payment",
+      "amount": 5,
+      "tiers": [],
+      "unitNote": "payment ($0/mo base)"
+    }
   },
   {
     "slug": "ignition",
@@ -905,8 +951,29 @@
     "sourceUrl": "https://www.thefirm.media/partners/pixie",
     "officialTitle": "Practice Management Software for Accounting Firms - Pixie",
     "checkedAt": "2026-12-20",
-    "pricingUrl": null,
-    "verifiedPrice": null
+    "pricingUrl": "https://www.usepixie.com/pricing",
+    "verifiedPrice": {
+      "plan": "Up to 250 clients",
+      "annualBilling": false,
+      "sourceUrl": "https://www.usepixie.com/pricing",
+      "kind": "client-tier",
+      "amount": 129,
+      "tiers": [
+        {
+          "maxClients": 250,
+          "monthly": 129
+        },
+        {
+          "maxClients": 500,
+          "monthly": 199
+        },
+        {
+          "maxClients": 1000,
+          "monthly": 329
+        }
+      ],
+      "unitNote": "firm / mo (unlimited users)"
+    }
   },
   {
     "slug": "glide",
@@ -1015,8 +1082,16 @@
     "sourceUrl": "https://www.thefirm.media/partners/a2x",
     "officialTitle": "Ecommerce Accounting Software For Sellers & Accountants - A2X",
     "checkedAt": "2026-12-20",
-    "pricingUrl": null,
-    "verifiedPrice": null
+    "pricingUrl": "https://www.a2xaccounting.com/pricing",
+    "verifiedPrice": {
+      "plan": "Starter (200 orders/mo)",
+      "annualBilling": false,
+      "sourceUrl": "https://www.a2xaccounting.com/pricing",
+      "kind": "flat-monthly",
+      "amount": 29,
+      "tiers": [],
+      "unitNote": "channel / mo"
+    }
   },
   {
     "slug": "simpleai-books",
@@ -1037,8 +1112,16 @@
     "sourceUrl": "https://www.thefirm.media/partners/synder",
     "officialTitle": "Synder Accounting Automation: Accounting Software for Online Sales",
     "checkedAt": "2026-12-20",
-    "pricingUrl": null,
-    "verifiedPrice": null
+    "pricingUrl": "https://synder.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Basic (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://synder.com/pricing/",
+      "kind": "flat-monthly",
+      "amount": 65,
+      "tiers": [],
+      "unitNote": "flat / mo (annual)"
+    }
   },
   {
     "slug": "saasant-transactions",
@@ -1091,17 +1174,6 @@
     "websiteUrl": "https://openpayout.com/",
     "sourceUrl": "https://www.thefirm.media/partners/open-payout",
     "officialTitle": "Accurate Shopify, Squarespace, Etsy, Wix And WooCommerce accounting with Open Payout, QuickBooks, Xero and FreshBooks!",
-    "checkedAt": "2026-12-20",
-    "pricingUrl": null,
-    "verifiedPrice": null
-  },
-  {
-    "slug": "wbsync",
-    "name": "Wbsync",
-    "category": "Bookkeeping",
-    "websiteUrl": "https://wbsync.com/",
-    "sourceUrl": "https://www.thefirm.media/partners/wbsync",
-    "officialTitle": "Wbsync | Connect Shopify & WooCommerce with MYOB & Xero",
     "checkedAt": "2026-12-20",
     "pricingUrl": null,
     "verifiedPrice": null
@@ -1168,17 +1240,6 @@
     "websiteUrl": "https://logicglue.com/",
     "sourceUrl": "https://www.thefirm.media/partners/logicglue",
     "officialTitle": "LogicGlue – AI for Xero & XPM | Claude Connector",
-    "checkedAt": "2026-12-20",
-    "pricingUrl": null,
-    "verifiedPrice": null
-  },
-  {
-    "slug": "reach-reporting",
-    "name": "Reach Reporting",
-    "category": "Reporting",
-    "websiteUrl": "https://reachreporting.com/",
-    "sourceUrl": "https://www.thefirm.media/partners/reach-reporting",
-    "officialTitle": "Reach Reporting",
     "checkedAt": "2026-12-20",
     "pricingUrl": null,
     "verifiedPrice": null
@@ -1391,5 +1452,139 @@
     "checkedAt": "2026-12-20",
     "pricingUrl": null,
     "verifiedPrice": null
+  },
+  {
+    "slug": "akaunting",
+    "name": "Akaunting",
+    "category": "Bookkeeping",
+    "websiteUrl": "https://akaunting.com/",
+    "sourceUrl": "https://github.com/akaunting/akaunting",
+    "officialTitle": "Online Accounting Software for Small Businesses",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/akaunting/akaunting",
+    "openSource": true,
+    "pricingUrl": "https://akaunting.com/pricing",
+    "verifiedPrice": {
+      "plan": "Plus (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://akaunting.com/pricing",
+      "kind": "flat-monthly",
+      "amount": 24,
+      "tiers": [],
+      "unitNote": "flat / mo (annual)"
+    }
+  },
+  {
+    "slug": "bigcapital",
+    "name": "Bigcapital",
+    "category": "Bookkeeping",
+    "websiteUrl": "https://bigcapital.app/",
+    "sourceUrl": "https://github.com/bigcapitalhq/bigcapital",
+    "officialTitle": "Open-Source Financial Accounting & Bookkeeping",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/bigcapitalhq/bigcapital",
+    "openSource": true,
+    "pricingUrl": "https://bigcapital.app/pricing",
+    "verifiedPrice": {
+      "plan": "Cloud Unlimited",
+      "annualBilling": false,
+      "sourceUrl": "https://bigcapital.app/pricing",
+      "kind": "flat-monthly",
+      "amount": 20,
+      "tiers": [],
+      "unitNote": "flat / mo"
+    }
+  },
+  {
+    "slug": "invoice-ninja",
+    "name": "Invoice Ninja",
+    "category": "Proposals and invoicing",
+    "websiteUrl": "https://invoiceninja.com/",
+    "sourceUrl": "https://github.com/invoiceninja/invoiceninja",
+    "officialTitle": "Open-Source Invoicing, Expenses & Time Tracking",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/invoiceninja/invoiceninja",
+    "openSource": true,
+    "pricingUrl": "https://invoiceninja.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Ninja Pro (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://invoiceninja.com/pricing/",
+      "kind": "flat-monthly",
+      "amount": 11.67,
+      "tiers": [],
+      "unitNote": "flat / mo ($140/yr)"
+    }
+  },
+  {
+    "slug": "erpnext-accounting",
+    "name": "ERPNext",
+    "category": "Practice management",
+    "websiteUrl": "https://erpnext.com/",
+    "sourceUrl": "https://github.com/frappe/erpnext",
+    "officialTitle": "Open-Source ERP & Multi-Company Accounting",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/frappe/erpnext",
+    "openSource": true
+  },
+  {
+    "slug": "gnucash",
+    "name": "GnuCash",
+    "category": "Bookkeeping",
+    "websiteUrl": "https://www.gnucash.org/",
+    "sourceUrl": "https://github.com/Gnucash/gnucash",
+    "officialTitle": "Free Double-Entry Accounting Software",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/Gnucash/gnucash",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open Source (Desktop)",
+      "annualBilling": true,
+      "sourceUrl": "https://www.gnucash.org/",
+      "kind": "free-oss",
+      "amount": 0,
+      "tiers": [],
+      "unitNote": "free license"
+    }
+  },
+  {
+    "slug": "actual-budget",
+    "name": "Actual Budget",
+    "category": "Reporting",
+    "websiteUrl": "https://actualbudget.org/",
+    "sourceUrl": "https://github.com/actualbudget/actual",
+    "officialTitle": "Local-First Open-Source Budget & Cashflow Reporting",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/actualbudget/actual",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open Source (Self-hosted)",
+      "annualBilling": true,
+      "sourceUrl": "https://actualbudget.org/",
+      "kind": "free-oss",
+      "amount": 0,
+      "tiers": [],
+      "unitNote": "free license"
+    }
+  },
+  {
+    "slug": "solidinvoice",
+    "name": "SolidInvoice",
+    "category": "Proposals and invoicing",
+    "websiteUrl": "https://solidinvoice.co/",
+    "sourceUrl": "https://github.com/SolidInvoice/SolidInvoice",
+    "officialTitle": "Simple Open-Source Invoicing & Client Billing",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/SolidInvoice/SolidInvoice",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open Source (Self-hosted)",
+      "annualBilling": true,
+      "sourceUrl": "https://solidinvoice.co/",
+      "kind": "free-oss",
+      "amount": 0,
+      "tiers": [],
+      "unitNote": "free license"
+    }
   }
 ]

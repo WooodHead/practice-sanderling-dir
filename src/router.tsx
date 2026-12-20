@@ -2,24 +2,35 @@ import { createRouter } from "@tanstack/react-router";
 import { routeTree } from "./routeTree.gen";
 import {
   createLocaleRouterRewrite,
+  extractLocaleFromPathname,
   type SiteLocale,
 } from "./lib/i18n-prefix-seo";
 import { Missing } from "./components/directory";
+
 export function getRouter() {
-  let locale: SiteLocale = "en";
-  const getLocale = () => locale;
+  let activeLocale: SiteLocale = "en";
   return createRouter({
     routeTree,
-    context: { getLocale },
-    rewrite: createLocaleRouterRewrite(getLocale, (value) => {
-      locale = value;
-    }),
-    defaultNotFoundComponent: Missing,
-    notFoundMode: "root",
+    context: {
+      getLocale: () => activeLocale,
+    },
     scrollRestoration: true,
     scrollRestorationBehavior: "instant",
+    notFoundMode: "root",
+    defaultNotFoundComponent: Missing,
+    rewrite: createLocaleRouterRewrite(
+      () => activeLocale,
+      (locale) => {
+        activeLocale = locale;
+      },
+    ),
+    defaultPreload: "intent",
+    defaultPreloadStaleTime: 0,
   });
 }
+
+export { extractLocaleFromPathname };
+
 declare module "@tanstack/react-router" {
   interface Register {
     router: ReturnType<typeof getRouter>;

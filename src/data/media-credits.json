@@ -1,0 +1,1136 @@
+[
+  {
+    "slug": "canopy",
+    "name": "Canopy",
+    "websiteUrl": "https://www.getcanopy.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "financial-cents",
+    "name": "Financial Cents",
+    "websiteUrl": "https://financial-cents.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "karbon",
+    "name": "Karbon",
+    "websiteUrl": "https://karbonhq.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "accelo",
+    "name": "Accelo",
+    "websiteUrl": "https://www.accelo.com/industries/accounting",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "client-hub",
+    "name": "Client Hub",
+    "websiteUrl": "https://www.clienthub.app/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "double",
+    "name": "Double",
+    "websiteUrl": "https://doublehq.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "firm360",
+    "name": "Firm360",
+    "websiteUrl": "https://www.myfirm360.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "jetpack-workflow",
+    "name": "Jetpack Workflow",
+    "websiteUrl": "https://jetpackworkflow.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "mango-practice-management",
+    "name": "Mango Practice Management",
+    "websiteUrl": "https://mangopractice.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "practicepro-365",
+    "name": "PracticePro 365",
+    "websiteUrl": "https://practicepro365.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "qount",
+    "name": "Qount",
+    "websiteUrl": "https://qount.io/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "tps-cloud-axis",
+    "name": "TPS Cloud Axis",
+    "websiteUrl": "https://tpssoftware.com/cloud-axis/pricing/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "uku",
+    "name": "Uku",
+    "websiteUrl": "https://getuku.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "aiwyn",
+    "name": "Aiwyn",
+    "websiteUrl": "https://www.aiwyn.ai/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "basil",
+    "name": "Basil",
+    "websiteUrl": "https://www.coraltreetech.com/basil",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "bookwits",
+    "name": "Bookwits",
+    "websiteUrl": "https://www.bookwits.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "zentrobiz",
+    "name": "ZentroBiz",
+    "websiteUrl": "https://zentrobiz.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "zoho-practice",
+    "name": "Zoho Practice",
+    "websiteUrl": "https://www.zoho.com/practice/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "aero-workflow",
+    "name": "Aero Workflow",
+    "websiteUrl": "https://www.aeroworkflow.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "elephant-cpa",
+    "name": "Elephant CPA",
+    "websiteUrl": "https://elephantcpa.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "iris-practice-engine",
+    "name": "IRIS Practice Engine",
+    "websiteUrl": "https://www.irisglobal.com/products/iris-practice-engine/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "iris-practice-management",
+    "name": "IRIS Practice Management",
+    "websiteUrl": "https://www.irisglobal.com/accounting/software/practice-management/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "officetools-cloud",
+    "name": "OfficeTools Cloud",
+    "websiteUrl": "https://officetools.com/",
+    "hasLogo": false,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "officetools-workspace",
+    "name": "OfficeTools WorkSpace",
+    "websiteUrl": "https://officetools.com/workspace/",
+    "hasLogo": false,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "onvio-firm-management",
+    "name": "Onvio Firm Management",
+    "websiteUrl": "https://tax.thomsonreuters.com/en/products/onvio-firm-management",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "pascal-workflow",
+    "name": "Pascal Workflow",
+    "websiteUrl": "https://www.pascalworkflow.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "practice-cs",
+    "name": "Practice CS",
+    "websiteUrl": "https://tax.thomsonreuters.com/en/products/practice-cs",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "senta",
+    "name": "Senta",
+    "websiteUrl": "https://www.senta.co/gb/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "xero-practice-manager",
+    "name": "Xero Practice Manager",
+    "websiteUrl": "https://www.xero.com/us/accountants-bookkeepers/partner-hub/practice-management/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "digits",
+    "name": "Digits",
+    "websiteUrl": "https://digits.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "quickbooks-online",
+    "name": "QuickBooks Online",
+    "websiteUrl": "https://quickbooks.intuit.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "righttool",
+    "name": "RightTool",
+    "websiteUrl": "https://righttool.app/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "uncat",
+    "name": "Uncat",
+    "websiteUrl": "https://www.uncat.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "basis",
+    "name": "Basis",
+    "websiteUrl": "https://www.getbasis.ai/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "patriot-accounting",
+    "name": "Patriot Accounting",
+    "websiteUrl": "https://www.patriotsoftware.com/accounting/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "puzzle",
+    "name": "Puzzle",
+    "websiteUrl": "https://puzzle.io/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "xero",
+    "name": "Xero",
+    "websiteUrl": "https://www.xero.com/us/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "zoho-books",
+    "name": "Zoho Books",
+    "websiteUrl": "https://www.zoho.com/us/books/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "count",
+    "name": "COUNT",
+    "websiteUrl": "https://www.getcount.com/us",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "kick",
+    "name": "Kick",
+    "websiteUrl": "https://www.kick.co/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "accounting-cs",
+    "name": "Accounting CS",
+    "websiteUrl": "https://tax.thomsonreuters.com/en/products/accounting-cs",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "accounting-power",
+    "name": "Accounting Power",
+    "websiteUrl": "https://www.accountantsworld.com/accounting-power/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "freeagent",
+    "name": "FreeAgent",
+    "websiteUrl": "https://www.freeagent.com/us/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "quickbooks-desktop",
+    "name": "QuickBooks Desktop",
+    "websiteUrl": "https://quickbooks.intuit.com/desktop/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "wave",
+    "name": "Wave",
+    "websiteUrl": "https://www.waveapps.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "accruer",
+    "name": "Accruer",
+    "websiteUrl": "https://www.finoptimal.com/accruer",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "truewind",
+    "name": "Truewind",
+    "websiteUrl": "https://truewind.ai/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "xenett",
+    "name": "Xenett",
+    "websiteUrl": "https://www.xenett.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "intuit-accountant-suite",
+    "name": "Intuit Accountant Suite",
+    "websiteUrl": "https://quickbooks.intuit.com/accountants/intuit-accountant-suite/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "talisman",
+    "name": "Talisman",
+    "websiteUrl": "https://www.gettalisman.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "anchor",
+    "name": "Anchor",
+    "websiteUrl": "https://www.sayanchor.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "ignition",
+    "name": "Ignition",
+    "websiteUrl": "https://www.ignitionapp.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "knuula",
+    "name": "Knuula",
+    "websiteUrl": "https://knuula.com/lander/demo-video",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "accountgroove",
+    "name": "AccountGroove",
+    "websiteUrl": "https://accountgroove.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "socket",
+    "name": "Socket",
+    "websiteUrl": "https://usesocket.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "g-accon",
+    "name": "G-Accon",
+    "websiteUrl": "https://g-accon.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "amalgam",
+    "name": "Amalgam",
+    "websiteUrl": "https://www.amalgam.me/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "liveflow",
+    "name": "LiveFlow",
+    "websiteUrl": "https://liveflow.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "translucent",
+    "name": "Translucent",
+    "websiteUrl": "https://www.translucent.io/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "wrangler",
+    "name": "Wrangler",
+    "websiteUrl": "https://www.finoptimal.com/wrangler",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "booker",
+    "name": "Booker",
+    "websiteUrl": "https://www.finoptimal.com/booker",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "abacor",
+    "name": "Abacor",
+    "websiteUrl": "https://www.abacor.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "ping",
+    "name": "Ping",
+    "websiteUrl": "https://www.pingassistant.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "vinyl",
+    "name": "Vinyl",
+    "websiteUrl": "https://www.usevinyl.com/us",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "brieff",
+    "name": "Brieff",
+    "websiteUrl": "https://www.brieff.io/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "contented",
+    "name": "Contented",
+    "websiteUrl": "https://www.contentedai.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "accountkit",
+    "name": "AccountKit",
+    "websiteUrl": "https://www.account-kit.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "link",
+    "name": "Link",
+    "websiteUrl": "https://www.linkhq.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "kloud-connect",
+    "name": "Kloud Connect",
+    "websiteUrl": "https://www.kloudconnect.com.au/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "medial",
+    "name": "Medial",
+    "websiteUrl": "https://www.medial.au",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "capium",
+    "name": "Capium",
+    "websiteUrl": "https://www.capium.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "brightmanager",
+    "name": "BrightManager",
+    "websiteUrl": "https://brightsg.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "engager",
+    "name": "Engager",
+    "websiteUrl": "https://engager.app/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "iris-elements",
+    "name": "IRIS Elements",
+    "websiteUrl": "https://www.iris.co.uk/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "appventory",
+    "name": "AppVentory",
+    "websiteUrl": "https://www.appventory.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "greatsoft",
+    "name": "GreatSoft",
+    "websiteUrl": "https://greatsoft.co.za/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "pixie",
+    "name": "Pixie",
+    "websiteUrl": "https://www.usepixie.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "glide",
+    "name": "Glide",
+    "websiteUrl": "https://glidecontrol.com/",
+    "hasLogo": false,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "fyi",
+    "name": "FYI",
+    "websiteUrl": "https://fyi.app/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "dext",
+    "name": "Dext",
+    "websiteUrl": "https://dext.com/us",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "hubdoc",
+    "name": "Hubdoc",
+    "websiteUrl": "https://www.hubdoc.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "content-snare",
+    "name": "Content Snare",
+    "websiteUrl": "https://contentsnare.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "suitefiles",
+    "name": "SuiteFiles",
+    "websiteUrl": "https://www.suitefiles.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "collectcue",
+    "name": "CollectCue",
+    "websiteUrl": "https://www.collectcue.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "datamolino",
+    "name": "Datamolino",
+    "websiteUrl": "https://www.datamolino.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "smartvault",
+    "name": "SmartVault",
+    "websiteUrl": "https://www.smartvault.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "a2x",
+    "name": "A2X",
+    "websiteUrl": "https://www.a2xaccounting.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "simpleai-books",
+    "name": "SimpleAI Books",
+    "websiteUrl": "https://simpleaiworks.com/en",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "synder",
+    "name": "Synder",
+    "websiteUrl": "https://synder.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "saasant-transactions",
+    "name": "SaasAnt Transactions",
+    "websiteUrl": "https://www.saasant.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "amaka",
+    "name": "Amaka",
+    "websiteUrl": "https://amaka.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "link-my-books",
+    "name": "Link My Books",
+    "websiteUrl": "https://linkmybooks.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "paytraqer",
+    "name": "PayTraQer",
+    "websiteUrl": "https://www.saasant.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "open-payout",
+    "name": "Open Payout",
+    "websiteUrl": "https://openpayout.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "carrytheone",
+    "name": "CarryTheOne",
+    "websiteUrl": "https://www.carrytheone.co.uk/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "centralbook",
+    "name": "CentralBook",
+    "websiteUrl": "https://www.centralbook.io/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "datasights",
+    "name": "dataSights",
+    "websiteUrl": "https://datasights.co/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "rechound",
+    "name": "RecHound",
+    "websiteUrl": "https://rechound.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "joiin",
+    "name": "joiin",
+    "websiteUrl": "https://www.joiin.co/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "logicglue",
+    "name": "LogicGlue",
+    "websiteUrl": "https://logicglue.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "syft",
+    "name": "Syft",
+    "websiteUrl": "https://syftanalytics.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "bi4cloud",
+    "name": "BI4Cloud",
+    "websiteUrl": "https://www.bi4cloud.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "radiuscore",
+    "name": "RadiusCore",
+    "websiteUrl": "https://radiuscore.co.nz/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "business-importer",
+    "name": "Business Importer",
+    "websiteUrl": "https://importer.synder.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "flex-financial-reporting",
+    "name": "Flex Financial Reporting",
+    "websiteUrl": "https://flexfinancialreporting.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "odatalink",
+    "name": "OdataLink",
+    "websiteUrl": "https://odatalink.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "scott-s-add-ins",
+    "name": "Scott's Add-ins",
+    "websiteUrl": "https://www.scottsaddins.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "tugger",
+    "name": "Tugger",
+    "websiteUrl": "https://tuggerapp.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "posttrans-for-xl",
+    "name": "PostTrans for XL",
+    "websiteUrl": "https://posttrans.co.uk/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "synchub",
+    "name": "SyncHub",
+    "websiteUrl": "https://www.synchub.io/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "connectorly-for-powerbi",
+    "name": "Connectorly for PowerBI",
+    "websiteUrl": "https://connectorly.io/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "xo-report",
+    "name": "XO Report",
+    "websiteUrl": "https://xo-report.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "xportmydata",
+    "name": "XportMyData",
+    "websiteUrl": "https://xportmydata.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "onboardme",
+    "name": "OnboardMe",
+    "websiteUrl": "https://www.onboardme.app/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "qwilr",
+    "name": "Qwilr",
+    "websiteUrl": "https://qwilr.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "fusesign",
+    "name": "FuseSign",
+    "websiteUrl": "https://www.fusesign.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "signwell",
+    "name": "SignWell",
+    "websiteUrl": "https://www.signwell.com:443/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "boma",
+    "name": "BOMA",
+    "websiteUrl": "https://boma.io/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "receiptor-ai",
+    "name": "Receiptor AI",
+    "websiteUrl": "https://receiptor.ai/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "akaunting",
+    "name": "Akaunting",
+    "websiteUrl": "https://akaunting.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "bigcapital",
+    "name": "Bigcapital",
+    "websiteUrl": "https://bigcapital.app/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "invoice-ninja",
+    "name": "Invoice Ninja",
+    "websiteUrl": "https://invoiceninja.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "erpnext-accounting",
+    "name": "ERPNext",
+    "websiteUrl": "https://erpnext.com/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "gnucash",
+    "name": "GnuCash",
+    "websiteUrl": "https://www.gnucash.org/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "actual-budget",
+    "name": "Actual Budget",
+    "websiteUrl": "https://actualbudget.org/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  },
+  {
+    "slug": "solidinvoice",
+    "name": "SolidInvoice",
+    "websiteUrl": "https://solidinvoice.co/",
+    "hasLogo": true,
+    "hasPreview": true,
+    "checkedAt": "2026-12-20",
+    "note": "Official site icon / public homepage screenshot captured for non-endorsement software identification and comparison."
+  }
+]

@@ -1,0 +1,398 @@
+{
+  "slug": "accounting-software-rfp-evaluation-checklist",
+  "title": "Accounting Practice Software RFP & Vendor Evaluation Checklist (2026)",
+  "summary": "A step-by-step Request for Proposal (RFP) and procurement scorecard for CPA, bookkeeping, and CAS firms covering must-pass security and export gates, live sandbox test scripts, 3-year verified pricing benchmarks, commercial red flags, and contract sign-off requirements.",
+  "updatedAt": "2026-12-20",
+  "readMinutes": 12,
+  "intro": [
+    "Switching practice management, billing, or core accounting software is one of the highest-friction operational projects an accounting firm undertakes. A polished sales demonstration hides workflow bottlenecks, tier-jump penalties, and restrictive exit clauses that only surface six months after launch—usually in the middle of tax season.",
+    "A disciplined Request for Proposal (RFP) protects managing partners and operations leads by forcing every shortlisted vendor to answer the same commercial, technical, security, and exit questions in writing before anyone signs an annual order form.",
+    "This checklist gives your evaluation committee a 100-point weighted scorecard, structured sandbox scripts, a three-year scaling table built on published USD list prices verified on 2026-12-20, and a worked RFP comparison for a growing 18-to-28-seat practice. All USD figures exclude optional add-ons, payment processing fees, and taxes; written vendor quotes always govern. This guide is for internal procurement and budgeting reference only and does not constitute tax, legal, audit, or accounting advice."
+  ],
+  "sections": [
+    {
+      "heading": "1. Setting Scope Before Issuing the RFP",
+      "paragraphs": [
+        "Most failed software selections start with an overly broad wish list. Before sending a questionnaire to vendors, assemble a small evaluation group representing the people who touch the system daily: one managing partner or COO, one senior manager or reviewer, one staff bookkeeper or tax preparer, and whoever owns IT security or client billing.",
+        "Document your exact baseline numbers so every vendor prices the same scenario. Include current and projected Year 3 headcount (separating full-time staff, seasonal preparers, and read-only partners), active versus archived client counts, number of monthly versus annual engagements, core ledger mix (QuickBooks Online, Xero, or alternatives), ecommerce sales channels, and average monthly invoice collections.",
+        "Separate mandatory requirements (must-pass items that disqualify a vendor immediately if missing) from scored differentiators. For example, automated SOC 2 security documentation and complete CSV/PDF client record export on exit should be mandatory gates, whereas customizable dashboard colors belong in lower-weight preference scoring."
+      ],
+      "bullets": [
+        "Limit the active RFP shortlist to 3–4 serious contenders—larger lists slow reviewers down and dilute demo preparation.",
+        "Ask every vendor to quote Year 1, Year 2, and Year 3 using identical seat, client, channel, and payment volume assumptions.",
+        "Exclude unverified placeholder estimates: keep QuickBooks Online client subscriptions on a separate line to be populated from a live written Intuit/ProAdvisor quote.",
+        "Publish your evaluation calendar upfront—typically 2 weeks for written RFP responses, 2 weeks for scripted demos and sandbox tests, 1 week for references and legal review, and 1 week for final selection."
+      ]
+    },
+    {
+      "heading": "2. Running Scripted Live Demos and Sandbox Tests (Not Vendor Slide Decks)",
+      "paragraphs": [
+        "Never buy accounting software based solely on a curated 45-minute vendor slideshow. Standard vendor demos showcase happy-path single-client scenarios and skip exception handling, permission errors, and multi-entity workflows.",
+        "Send identical test scripts to every finalist five business days prior to the live session. Require the vendor's solutions engineer—not just an account executive—to complete each workflow live inside a sandbox containing messy, realistic data (prior-year extensions, partial client uploads, bounced recurring tasks, and reassigned staff reviewers).",
+        "After the live walkthrough, request a two-week hands-on sandbox account for at least two staff preparers and one manager. Measure how many clicks routine tasks require, whether notifications become noisy, and whether new hires can follow a recurring close checklist without side spreadsheets."
+      ],
+      "bullets": [
+        "Script 1 — Recurring Monthly Close: Clone a month-end bookkeeping checklist across 10 sample clients, reassign one manager mid-month, and verify overdue alerts roll cleanly into the team dashboard.",
+        "Script 2 — Client Document Chasing: Trigger an automated document request for bank statements, upload a partial PDF from a mock client portal view, and check how the staff team tracks the missing item.",
+        "Script 3 — Ledger & Ecommerce Exception Check: Post a sample settlement batch (gross sales, fees, refunds, sales tax), confirm how duplicate imports are blocked, and inspect the audit log for user attribution.",
+        "Script 4 — Complete Offboarding Export: Export one client's complete task history, notes, uploaded attachments, and contact metadata into open formats (CSV/PDF) and confirm whether proprietary locking prevents reuse."
+      ]
+    },
+    {
+      "heading": "3. Auditing Pricing Mechanics and 3-Year Scaling Risk",
+      "paragraphs": [
+        "Two vendors with similar Year 1 monthly quotes can diverge by tens of thousands of dollars over 36 months once hiring, client acquisition, or feature upgrades kick in. Your RFP commercial sheet must expose the exact billing meter behind every line item.",
+        "Compare published pricing structures as of 2026-12-20 carefully. Per-seat annual plans—including Uku Team ($38/seat/mo), Financial Cents Team ($49/seat/mo), Firm360 Basic ($49/seat/mo), Karbon Team ($59/seat/mo), Client Hub Practice Manager ($59/seat/mo), Canopy Standard ($74/seat/mo), Firm360 Standard ($79/seat/mo), Client Hub PLUS ($79/seat/mo), and Firm360 Premium ($99/seat/mo)—multiply directly by headcount. Monthly per-seat plans such as Basil Advanced ($45/seat/mo) and Jetpack Workflow Starter ($49/seat/mo) preserve flexibility to scale down during off-peak seasons, while Client Hub Solopreneur ($49/mo) fits single-user practices.",
+        "By contrast, flat firm seat bands such as Aero Workflow (≤5 seats $108/mo, ≤25 seats $200/mo, ≤50 seats $295/mo billed annually) and unlimited-user client tiers such as Pixie (≤250 clients $129/mo, 251–500 clients $199/mo, 501–1,000 clients $329/mo billed monthly) create step-function jumps at specific thresholds. Finally, usage-based tools add another axis: Xenett Automate + Workflow ($10/client/mo), A2X Starter ($29/mo per channel for up to 200 orders/mo), Synder Basic ($65/mo billed annually), and Anchor ($0/mo base plus $5 per payment received), alongside fixed ledger and invoicing anchors like Xero Established ($97/mo regular US), Wave Pro ($19/mo), Akaunting Plus ($24/mo billed annually), Bigcapital Cloud Unlimited ($20/mo), Invoice Ninja Pro ($11.67/mo billed annually, $140/yr), and $0 open-source alternatives (GnuCash, Actual Budget, SolidInvoice)."
+      ],
+      "bullets": [
+        "Always check intra-vendor tier jump traps: moving from Firm360 Basic ($49/seat/mo) to Standard ($79/seat/mo) or Premium ($99/seat/mo)—or Client Hub Practice Manager ($59/seat/mo) to PLUS ($79/seat/mo)—reprices every seat if mixed licenses are disallowed.",
+        "Require written confirmation of what triggers band upgrades on flat tools (for instance, archived clients inside Pixie or seasonal preparers inside Aero Workflow).",
+        "Benchmark ecommerce connectors separately from core workflow: confirm exact overage quotes once a channel exceeds A2X Starter's 200 orders/mo cap.",
+        "Treat Anchor's $0 base fee carefully during RFP comparisons: zero monthly base looks attractive in Year 1, yet per-payment volume fees scale steeply by Year 3 compared with fixed invoicing software such as Invoice Ninja Pro ($140/yr, excluding external payment processor fees)."
+      ]
+    },
+    {
+      "heading": "4. Security, Data Ownership, and Reference Checks",
+      "paragraphs": [
+        "Accounting practices hold sensitive banking credentials, tax identifiers, payroll files, and financial statements. A low monthly subscription never justifies weak access controls or vague data-deletion policies.",
+        "Require written answers to a concise security appendix covering multi-factor authentication (MFA) enforcement, single sign-on (SSO) availability (and whether SSO forces a higher tier), role-based permissions, encryption at rest and in transit, backup frequency, incident notification timelines, and independent assurance reports (such as SOC 2 Type II or ISO 27001, where applicable).",
+        "Conduct at least two unscripted peer reference calls—ideally firms of similar size and service mix that you source independently through professional communities rather than picking exclusively from the vendor's handpicked list. Ask specifically how support behaved during peak filing weeks, what broke after migration, and which unexpected fees appeared on Year 2 renewal invoices."
+      ],
+      "bullets": [
+        "Verify whether subcontractors, offshore staff, or temporary interns can be restricted to assigned client files only.",
+        "Ask where customer data is hosted geographically and confirm alignment with local privacy regulations and client engagement commitments.",
+        "Request a written data-retention and destruction timeline after contract termination (for example, 30–60 days to export archives followed by certified deletion).",
+        "Ask every reference one direct question: 'Knowing what you know after 12 months, which line item on your invoice surprised you most?'"
+      ]
+    },
+    {
+      "heading": "5. Contract Terms, Implementation Checkpoints, and Rollback Readiness",
+      "paragraphs": [
+        "Before the managing partner signs an order form, run the legal and commercial summary through a structured final audit. Verbal promises made by sales reps during demos hold zero contractual weight unless incorporated directly into the master service agreement or order schedule.",
+        "Watch auto-renewal traps and renewal-price caps closely. Many SaaS agreements require 30 to 90 days of written non-renewal notice before the end of an annual term; missing that window locks the firm into another full year at updated list pricing. Request an explicit written renewal uplift cap (or fixed Year 2–3 rate card) whenever committing annually.",
+        "Finally, build a rollback plan before cutting over live client deadlines. Run parallel tracking for one complete month-end close cycle inside the new system before turning off your legacy board, verify every active recurring schedule imported correctly, and export a dated baseline backup of the outgoing system."
+      ],
+      "bullets": [
+        "Confirm in writing whether unused seats can be reduced at renewal—or mid-term for monthly plans—without penalty.",
+        "Ensure implementation milestones tie to verified deliverables (client list imported, recurring templates built, staff trained) rather than arbitrary calendar dates.",
+        "Check support SLA response windows during high-volume tax and year-end close months.",
+        "Archive the signed written quote, completed RFP scorecard, security documentation, and exported legacy backup in one internal folder for future renewal audits."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1. Weighted RFP Evaluation Scorecard (100 Points Total)",
+      "headers": [
+        "Evaluation Category",
+        "Weight",
+        "Must-Pass Threshold",
+        "Verification Method",
+        "Operational Risk If Missed"
+      ],
+      "rows": [
+        [
+          "Workflow & Core Ledger Fit",
+          "25 pts",
+          "Supports recurring tasks, review sign-off, portal & ledger sync",
+          "Live sandbox test with 3 real firm engagements",
+          "Staff revert to spreadsheets and fragmented email threads"
+        ],
+        [
+          "Data Portability & Export Rights",
+          "15 pts",
+          "Complete CSV/PDF export of client records, notes & history",
+          "Contract clause review + live sample export test",
+          "Severe vendor lock-in during a future switch"
+        ],
+        [
+          "Security, Roles & Audit Trail",
+          "15 pts",
+          "MFA, role-based access, change logs, current security report",
+          "Written security questionnaire + DPA review",
+          "Unauthorized exposure of sensitive client records"
+        ],
+        [
+          "Pricing Model & 3-Year Scaling",
+          "15 pts",
+          "All unit drivers, tier cliffs & add-ons disclosed in writing",
+          "Itemized 3-year written quote comparison",
+          "Surprise mid-term jumps or add-on cost sprawl"
+        ],
+        [
+          "Implementation & Support SLAs",
+          "10 pts",
+          "Clear onboarding plan, training hours & escalation window",
+          "Support schedule + 2 peer reference calls",
+          "Missed month-end closes or stalled rollout"
+        ],
+        [
+          "Integrations & Sync Reliability",
+          "10 pts",
+          "Documented QBO/Xero sync; ecommerce order caps disclosed",
+          "Live batch posting + duplicate-prevention test",
+          "Duplicate ledger entries or broken reconciliations"
+        ],
+        [
+          "Contract Flexibility & Exit Terms",
+          "10 pts",
+          "Clear cancellation notice, refund rule & post-exit access",
+          "Legal review of MSA & order form",
+          "Unwanted auto-renewal for an extra annual term"
+        ]
+      ]
+    },
+    {
+      "title": "Table 2. Verified Pricing Model Audit Guide for RFP Questionnaires (2026-12-20)",
+      "headers": [
+        "Billing Model",
+        "Published Benchmark Vendors & Rates",
+        "Primary Cost Trigger",
+        "Mandatory Vendor Clarification Question"
+      ],
+      "rows": [
+        [
+          "Per-seat (annual billing)",
+          "Uku Team $38; Financial Cents Team $49; Firm360 Basic $49; Karbon Team $59; Client Hub PM $59; Canopy Standard $74; Firm360 Standard $79; Client Hub PLUS $79; Firm360 Premium $99 (/seat/mo)",
+          "Staff, contractor, and seasonal preparer headcount",
+          "Are read-only partners, interns, or seasonal temps billed as full paid seats?"
+        ],
+        [
+          "Per-seat (monthly billing)",
+          "Basil Advanced $45/seat/mo; Jetpack Workflow Starter $49/seat/mo; Client Hub Solopreneur $49 (single user)",
+          "Monthly active seat count",
+          "Can seats be paused or lowered immediately during slow off-season months?"
+        ],
+        [
+          "Flat firm seat bands (annual)",
+          "Aero Workflow: ≤5 seats $108/mo; ≤25 seats $200/mo; ≤50 seats $295/mo",
+          "Crossing seat-bracket boundaries (e.g., 5→6 or 25→26)",
+          "Does adding one temporary user trigger a full-year pro-rata band upgrade?"
+        ],
+        [
+          "Client-tier bands (unlimited users)",
+          "Pixie: ≤250 clients $129/mo; 251–500 clients $199/mo; 501–1,000 clients $329/mo (monthly)",
+          "Crossing 250 or 500 active client records",
+          "Are archived, prospect, or annual-only clients counted toward the band?"
+        ],
+        [
+          "Per-client review add-on",
+          "Xenett Automate + Workflow: $10/client/mo",
+          "Enrolled client entity count",
+          "Can we selectively enroll only monthly close clients without paying firm-wide?"
+        ],
+        [
+          "Usage-based collection fee",
+          "Anchor: $0/mo base, $5/payment received",
+          "Monthly paid invoice volume",
+          "Are partial payments, failed retries, or refunded payments charged $5 each?"
+        ],
+        [
+          "Ledgers, connectors & open source",
+          "Xero Established $97/mo; Wave Pro $19/mo; Akaunting Plus $24/mo (annual); Bigcapital Cloud Unlimited $20/mo; Invoice Ninja Pro $11.67/mo ($140/yr); A2X Starter $29/mo/channel (200 orders/mo); Synder Basic $65/mo (annual); Open Source $0 license",
+          "Extra entities, order counts >200/mo, paid modules, hosting labor",
+          "What written price applies above Starter caps, and what add-ons are excluded?"
+        ]
+      ]
+    },
+    {
+      "title": "Table 3. Three-Year Practice Management Published Cost Projection (18→24→28 Seats; 300→420→560 Clients)",
+      "headers": [
+        "Vendor & Plan (2026-12-20 List)",
+        "Year 1 (18 seats / 300 clients)",
+        "Year 2 (24 seats / 420 clients)",
+        "Year 3 (28 seats / 560 clients)",
+        "3-Year Published Total"
+      ],
+      "rows": [
+        [
+          "Aero Workflow (annual bands)",
+          "$2,400 (≤25 band)",
+          "$2,400 (≤25 band)",
+          "$3,540 (≤50 band)",
+          "$8,340"
+        ],
+        [
+          "Pixie (client tiers, unlimited users)",
+          "$2,388 (251–500 tier)",
+          "$2,388 (251–500 tier)",
+          "$3,948 (501–1,000 tier)",
+          "$8,724"
+        ],
+        [
+          "Uku Team ($38/seat/mo annual)",
+          "$8,208",
+          "$10,944",
+          "$12,768",
+          "$31,920"
+        ],
+        [
+          "Basil Advanced ($45/seat/mo monthly)",
+          "$9,720",
+          "$12,960",
+          "$15,120",
+          "$37,800"
+        ],
+        [
+          "Financial Cents Team / Jetpack Starter / Firm360 Basic ($49/seat/mo)",
+          "$10,584",
+          "$14,112",
+          "$16,464",
+          "$41,160"
+        ],
+        [
+          "Karbon Team / Client Hub Practice Manager ($59/seat/mo annual)",
+          "$12,744",
+          "$16,992",
+          "$19,824",
+          "$49,560"
+        ],
+        [
+          "Canopy Standard ($74/seat/mo annual)",
+          "$15,984",
+          "$21,312",
+          "$24,864",
+          "$62,160"
+        ],
+        [
+          "Firm360 Standard / Client Hub PLUS ($79/seat/mo annual)",
+          "$17,064",
+          "$22,752",
+          "$26,544",
+          "$66,360"
+        ],
+        [
+          "Firm360 Premium ($99/seat/mo annual)",
+          "$21,384",
+          "$28,512",
+          "$33,264",
+          "$83,160"
+        ]
+      ]
+    },
+    {
+      "title": "Table 4. Pre-Signature Contract & Commercial Red-Flag Checklist",
+      "headers": [
+        "Contract Clause",
+        "Request in Writing",
+        "Red Flag / Unacceptable Default",
+        "Internal Reviewer"
+      ],
+      "rows": [
+        [
+          "Auto-renewal notice",
+          "30-day (or shorter) email notice window with vendor reminder",
+          "90-day non-renewal window buried in online terms",
+          "Managing Partner / Ops"
+        ],
+        [
+          "Renewal price cap",
+          "Fixed multi-year pricing or written annual uplift ceiling",
+          "Unrestricted list-price resets upon every renewal",
+          "Managing Partner / CFO"
+        ],
+        [
+          "Seat / client reduction",
+          "Ability to drop inactive seats or downgrade bands at renewal",
+          "Downward adjustments barred even after client attrition",
+          "Operations Lead"
+        ],
+        [
+          "Feature-tier separation",
+          "Written list of what is inside base tier vs. paid add-on",
+          "Core export, API, or SSO hidden behind mandatory tier jump",
+          "IT / Security Lead"
+        ],
+        [
+          "Data export & exit window",
+          "60-day post-termination read/export window in CSV/PDF",
+          "Account locked immediately on cancellation date",
+          "IT / Legal Counsel"
+        ],
+        [
+          "Connector & volume caps",
+          "Explicit limits (e.g., orders/mo, channels, clients) & overage fee",
+          "Vague 'fair use' clause enabling surprise back-billing",
+          "Accounting Manager"
+        ],
+        [
+          "Payment & refund fees",
+          "Written treatment of failed, partial, or refunded payments",
+          "Per-payment fee applied twice on retries or chargebacks",
+          "Billing Coordinator"
+        ],
+        [
+          "Peak-season support SLA",
+          "Defined ticket response times for Q1 tax & month-end close",
+          "Best-effort email support with no escalation contact",
+          "Operations Lead"
+        ]
+      ]
+    }
+  ],
+  "caseStudy": {
+    "title": "Worked Scenario: 6-Week RFP Comparison for an 18-to-28-Seat Practice",
+    "paragraphs": [
+      "Consider an accounting and CAS practice starting Year 1 with 18 staff seats and 300 active clients, projecting growth to 24 seats and 420 clients in Year 2, and reaching 28 seats and 560 clients in Year 3. Regardless of which practice management finalist wins, the firm plans to keep its own ledger on Xero Established ($97/mo regular US = $1,164/yr, or $3,492 over 3 years), run Synder Basic ($65/mo billed annually = $780/yr, or $2,340 over 3 years), and selectively enroll 40, 50, and 60 monthly close clients in Xenett Automate + Workflow ($10/client/mo: $4,800 Year 1, $6,000 Year 2, $7,200 Year 3 = $18,000 over 3 years). QuickBooks Online client files are excluded here and collected separately via written Intuit quote.",
+      "On practice management alone, Table 3 shows a massive three-year spread across finalists: Finalist A (Canopy Standard at $74/seat/mo annual) totals $62,160 over 3 years ($15,984 + $21,312 + $24,864). Finalist B (Karbon Team at $59/seat/mo annual) totals $49,560 over 3 years ($12,744 + $16,992 + $19,824). Finalist C (Pixie unlimited users, 251–500 tier in Years 1–2 and 501–1,000 tier in Year 3) totals $8,724 over 3 years ($2,388 + $2,388 + $3,948). Note that choosing Aero Workflow's firm bands instead yields $8,340 over 3 years ($2,400 + $2,400 + $3,540).",
+      "Next, the RFP audits the billing module separately. With Invoice Ninja Pro ($11.67/mo billed annually, $140/yr = $420 over 3 years), the combined 3-year ancillary stack totals $24,252 ($3,492 + $2,340 + $18,000 + $420). If the firm instead selects Anchor ($0/mo base plus $5/payment received) for 200, 260, and 320 monthly payments across Years 1–3, Anchor platform fees alone equal $12,000 in Year 1, $15,600 in Year 2, and $19,200 in Year 3—totaling $46,800 over 3 years and raising the ancillary stack to $70,632 (a $46,380 three-year delta before considering external payment-processor fees on Invoice Ninja Pro or proposal-to-cash time savings inside Anchor).",
+      "Combining practice management with the baseline Invoice Ninja Pro ancillary stack gives 3-year published list totals of $86,412 for Finalist A (Canopy Standard), $73,812 for Finalist B (Karbon Team), and $32,976 for Finalist C (Pixie)—or $132,792, $120,192, and $79,356 respectively when paired with Anchor at those payment volumes. Finalist A costs $12,600 more than Finalist B over 3 years and $53,436 more than Finalist C on published base list pricing alone.",
+      "Using the 100-point scorecard prevents the committee from picking solely on the lowest sticker price—or blindly buying the priciest suite. If Finalist C fails the firm's email-collaboration or tax-workflow sandbox script, the committee can eliminate it on functional fit. Between Finalist A and Finalist B, the $12,600 three-year spread provides a concrete number for negotiation and ROI justification: Finalist A must demonstrate clearly measurable advantage in tax/client workflow features or written bundling concessions covering add-ons outside the Standard rate."
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long should a mid-size accounting firm RFP process realistically take?",
+      "a": "Plan for roughly six weeks from scope sign-off to contract signature: two weeks for written vendor responses and itemized 3-year quotes, two weeks for scripted live demos and hands-on sandbox tests, one week for peer references and security review, and one week for legal redlines and final selection. Compressing sandbox testing into one afternoon is the top cause of post-launch buyer's remorse."
+    },
+    {
+      "q": "Should we disclose our target budget inside the RFP document?",
+      "a": "Sharing a rough annual band can screen out mismatched enterprise suites, but avoid revealing an exact maximum ceiling upfront. If vendors know your ceiling, quotes tend to drift right up to it. Instead, publish your exact seat counts, active client counts, payment volume, and required deliverables, then compare itemized 3-year written quotes side by side against verified public benchmarks."
+    },
+    {
+      "q": "Why evaluate Anchor separately from practice management in the 3-year model?",
+      "a": "Anchor charges $0/mo base plus $5 per payment received, so its total cost moves with monthly invoice volume rather than staff seats or client records. At 200 to 320 payments/mo over three years, Anchor totals $46,800 in platform fees—nearly rivaling an entire Karbon Team subscription ($49,560). Keeping billing software on its own evaluation track lets the firm weigh payment-collection convenience honestly against low fixed-fee invoicing alternatives like Invoice Ninja Pro ($420 over 3 years, processor fees excluded)."
+    },
+    {
+      "q": "Can we rely on published web pricing instead of requesting written RFP quotes?",
+      "a": "Published rates—such as those verified on 2026-12-20 in this guide—are excellent for shortlisting and sanity-checking 3-year scaling behavior. However, you should never sign an order form without a written quote confirming optional add-ons, regional taxes, QuickBooks Online wholesale terms (if applicable), seasonal seat treatment, implementation fees, and renewal uplift caps."
+    },
+    {
+      "q": "What if a vendor refuses to grant a hands-on sandbox or sample export test?",
+      "a": "Treat refusal to prove basic CSV/PDF data export or allow a structured trial as a major warning sign. Reputable practice management and ledger vendors readily demonstrate exit portability and sandbox workflows; if a vendor blocks export testing before purchase, recovering your firm's client history during a future migration will likely be far harder."
+    },
+    {
+      "q": "How do open-source tools fit inside a formal accounting firm RFP?",
+      "a": "Open-source tools such as GnuCash, Actual Budget, and SolidInvoice carry $0 software license fees and can serve well as benchmark baselines for internal firm books or simple standalone billing. Inside a scored RFP, still evaluate them across the exact same security, backup, integration, and internal IT labor criteria—because $0 license cost can hide substantial setup and maintenance time."
+    },
+    {
+      "q": "Does this RFP guide replace legal counsel, tax advice, or professional audit standards?",
+      "a": "No. All pricing figures represent verified December 2026 published base USD rates excluding add-ons, taxes, and payment processing fees, and written vendor quotes always govern purchasing decisions. This content is for internal procurement and budgeting reference only and does not constitute tax, legal, audit, or accounting advice; have qualified legal counsel review final master service agreements and data-processing addenda."
+    }
+  ],
+  "sources": [
+    { "label": "Canopy Pricing", "url": "https://www.getcanopy.com/pricing/" },
+    { "label": "Firm360 Pricing", "url": "https://www.myfirm360.com/pricing/" },
+    { "label": "Karbon Pricing", "url": "https://karbonhq.com/pricing-b/" },
+    { "label": "Client Hub Pricing", "url": "https://www.clienthub.app/pricing" },
+    { "label": "Financial Cents Pricing", "url": "https://financial-cents.com/pricing/" },
+    { "label": "Jetpack Workflow Pricing", "url": "https://jetpackworkflow.com/pricing/" },
+    { "label": "Basil (CoralTree Tech) Pricing", "url": "https://www.coraltreetech.com/basil" },
+    { "label": "Uku Pricing", "url": "https://getuku.com/pricing/" },
+    { "label": "Aero Workflow Pricing", "url": "https://www.aeroworkflow.com/pricing/" },
+    { "label": "Pixie Pricing", "url": "https://www.usepixie.com/pricing" },
+    { "label": "Xenett Pricing", "url": "https://www.xenett.com/pricing" },
+    { "label": "Xero US Pricing Plans", "url": "https://www.xero.com/us/pricing-plans/" },
+    { "label": "Anchor Pricing", "url": "https://www.sayanchor.com/pricing" },
+    { "label": "Invoice Ninja Pricing", "url": "https://invoiceninja.com/pricing/" },
+    { "label": "A2X Pricing", "url": "https://www.a2xaccounting.com/pricing" },
+    { "label": "Synder Pricing", "url": "https://synder.com/pricing/" },
+    { "label": "Wave Pricing", "url": "https://www.waveapps.com/pricing" },
+    { "label": "Akaunting Pricing", "url": "https://akaunting.com/pricing" },
+    { "label": "Bigcapital Pricing", "url": "https://bigcapital.app/pricing" },
+    { "label": "GnuCash Open Source", "url": "https://www.gnucash.org/" },
+    { "label": "Actual Budget Open Source", "url": "https://actualbudget.org/" },
+    { "label": "SolidInvoice Open Source", "url": "https://solidinvoice.co/" }
+  ]
+}

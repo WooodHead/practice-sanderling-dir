@@ -4,6 +4,88 @@
   "main": "src/worker/index.ts",
   "compatibility_date": "2026-01-01",
   "compatibility_flags": ["nodejs_compat"],
-  "assets": {"directory":"./dist/client","binding":"ASSETS","run_worker_first":true},
-  "observability":{"enabled":true}
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  },
+  "vars": {
+    "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+    "SITE_STAGE": "local",
+    "INDEXNOW_KEY": "ee84aeefab8a171735bab3dae358374f"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "practice-sanderling-dir-db-dev",
+      "database_id": "649bb05e-e4d9-44e1-908c-db03895beee7"
+    }
+  ],
+  "services": [
+    {
+      "binding": "WINDSEED_AUTH",
+      "service": "windseed-app-dev"
+    }
+  ],
+  "env": {
+    "dev": {
+      "name": "practice-sanderling-dir-dev",
+      "vars": {
+        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+        "SITE_STAGE": "dev",
+        "INDEXNOW_KEY": "ee84aeefab8a171735bab3dae358374f"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "practice-sanderling-dir-db-dev",
+          "database_id": "649bb05e-e4d9-44e1-908c-db03895beee7"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "practicesanderling-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ]
+    },
+    "prod": {
+      "name": "practice-sanderling-dir",
+      "vars": {
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "SITE_STAGE": "prod",
+        "INDEXNOW_KEY": "ee84aeefab8a171735bab3dae358374f"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "practice-sanderling-dir-db",
+          "database_id": "d462dd07-76e5-4b83-8f06-67f1494f8041"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "practicesanderling.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": ["23 5 * * *"]
+      }
+    }
+  }
 }

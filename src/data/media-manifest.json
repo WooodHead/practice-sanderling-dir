@@ -1,0 +1,506 @@
+{
+  "canopy": {
+    "logo": "/media/items/logos/canopy.png",
+    "preview": "/media/items/previews/canopy.jpg"
+  },
+  "financial-cents": {
+    "logo": "/media/items/logos/financial-cents.png",
+    "preview": "/media/items/previews/financial-cents.jpg"
+  },
+  "karbon": {
+    "logo": "/media/items/logos/karbon.png",
+    "preview": "/media/items/previews/karbon.jpg"
+  },
+  "accelo": {
+    "logo": "/media/items/logos/accelo.png",
+    "preview": "/media/items/previews/accelo.jpg"
+  },
+  "client-hub": {
+    "logo": "/media/items/logos/client-hub.png",
+    "preview": "/media/items/previews/client-hub.jpg"
+  },
+  "double": {
+    "logo": "/media/items/logos/double.png",
+    "preview": "/media/items/previews/double.jpg"
+  },
+  "firm360": {
+    "logo": "/media/items/logos/firm360.png",
+    "preview": "/media/items/previews/firm360.jpg"
+  },
+  "jetpack-workflow": {
+    "logo": "/media/items/logos/jetpack-workflow.png",
+    "preview": "/media/items/previews/jetpack-workflow.jpg"
+  },
+  "mango-practice-management": {
+    "logo": "/media/items/logos/mango-practice-management.png",
+    "preview": "/media/items/previews/mango-practice-management.jpg"
+  },
+  "practicepro-365": {
+    "logo": "/media/items/logos/practicepro-365.png",
+    "preview": "/media/items/previews/practicepro-365.jpg"
+  },
+  "qount": {
+    "logo": "/media/items/logos/qount.png",
+    "preview": "/media/items/previews/qount.jpg"
+  },
+  "tps-cloud-axis": {
+    "logo": "/media/items/logos/tps-cloud-axis.png",
+    "preview": "/media/items/previews/tps-cloud-axis.jpg"
+  },
+  "uku": {
+    "logo": "/media/items/logos/uku.png",
+    "preview": "/media/items/previews/uku.jpg"
+  },
+  "aiwyn": {
+    "logo": "/media/items/logos/aiwyn.png",
+    "preview": "/media/items/previews/aiwyn.jpg"
+  },
+  "basil": {
+    "logo": "/media/items/logos/basil.png",
+    "preview": "/media/items/previews/basil.jpg"
+  },
+  "bookwits": {
+    "logo": "/media/items/logos/bookwits.png",
+    "preview": "/media/items/previews/bookwits.jpg"
+  },
+  "zentrobiz": {
+    "logo": "/media/items/logos/zentrobiz.png",
+    "preview": "/media/items/previews/zentrobiz.jpg"
+  },
+  "zoho-practice": {
+    "logo": "/media/items/logos/zoho-practice.png",
+    "preview": "/media/items/previews/zoho-practice.jpg"
+  },
+  "aero-workflow": {
+    "logo": "/media/items/logos/aero-workflow.png",
+    "preview": "/media/items/previews/aero-workflow.jpg"
+  },
+  "elephant-cpa": {
+    "logo": "/media/items/logos/elephant-cpa.png",
+    "preview": "/media/items/previews/elephant-cpa.jpg"
+  },
+  "iris-practice-engine": {
+    "logo": "/media/items/logos/iris-practice-engine.png",
+    "preview": "/media/items/previews/iris-practice-engine.jpg"
+  },
+  "iris-practice-management": {
+    "logo": "/media/items/logos/iris-practice-management.png",
+    "preview": "/media/items/previews/iris-practice-management.jpg"
+  },
+  "officetools-cloud": {
+    "logo": null,
+    "preview": "/media/items/previews/officetools-cloud.jpg"
+  },
+  "officetools-workspace": {
+    "logo": null,
+    "preview": "/media/items/previews/officetools-workspace.jpg"
+  },
+  "onvio-firm-management": {
+    "logo": "/media/items/logos/onvio-firm-management.png",
+    "preview": "/media/items/previews/onvio-firm-management.jpg"
+  },
+  "pascal-workflow": {
+    "logo": "/media/items/logos/pascal-workflow.png",
+    "preview": "/media/items/previews/pascal-workflow.jpg"
+  },
+  "practice-cs": {
+    "logo": "/media/items/logos/practice-cs.png",
+    "preview": "/media/items/previews/practice-cs.jpg"
+  },
+  "senta": {
+    "logo": "/media/items/logos/senta.png",
+    "preview": "/media/items/previews/senta.jpg"
+  },
+  "xero-practice-manager": {
+    "logo": "/media/items/logos/xero-practice-manager.png",
+    "preview": "/media/items/previews/xero-practice-manager.jpg"
+  },
+  "digits": {
+    "logo": "/media/items/logos/digits.png",
+    "preview": "/media/items/previews/digits.jpg"
+  },
+  "quickbooks-online": {
+    "logo": "/media/items/logos/quickbooks-online.png",
+    "preview": "/media/items/previews/quickbooks-online.jpg"
+  },
+  "righttool": {
+    "logo": "/media/items/logos/righttool.png",
+    "preview": "/media/items/previews/righttool.jpg"
+  },
+  "uncat": {
+    "logo": "/media/items/logos/uncat.png",
+    "preview": "/media/items/previews/uncat.jpg"
+  },
+  "basis": {
+    "logo": "/media/items/logos/basis.png",
+    "preview": "/media/items/previews/basis.jpg"
+  },
+  "patriot-accounting": {
+    "logo": "/media/items/logos/patriot-accounting.png",
+    "preview": "/media/items/previews/patriot-accounting.jpg"
+  },
+  "puzzle": {
+    "logo": "/media/items/logos/puzzle.png",
+    "preview": "/media/items/previews/puzzle.jpg"
+  },
+  "xero": {
+    "logo": "/media/items/logos/xero.png",
+    "preview": "/media/items/previews/xero.jpg"
+  },
+  "zoho-books": {
+    "logo": "/media/items/logos/zoho-books.png",
+    "preview": "/media/items/previews/zoho-books.jpg"
+  },
+  "count": {
+    "logo": "/media/items/logos/count.png",
+    "preview": "/media/items/previews/count.jpg"
+  },
+  "kick": {
+    "logo": "/media/items/logos/kick.png",
+    "preview": "/media/items/previews/kick.jpg"
+  },
+  "accounting-cs": {
+    "logo": "/media/items/logos/accounting-cs.png",
+    "preview": "/media/items/previews/accounting-cs.jpg"
+  },
+  "accounting-power": {
+    "logo": "/media/items/logos/accounting-power.png",
+    "preview": "/media/items/previews/accounting-power.jpg"
+  },
+  "freeagent": {
+    "logo": "/media/items/logos/freeagent.png",
+    "preview": "/media/items/previews/freeagent.jpg"
+  },
+  "quickbooks-desktop": {
+    "logo": "/media/items/logos/quickbooks-desktop.png",
+    "preview": "/media/items/previews/quickbooks-desktop.jpg"
+  },
+  "wave": {
+    "logo": "/media/items/logos/wave.png",
+    "preview": "/media/items/previews/wave.jpg"
+  },
+  "accruer": {
+    "logo": "/media/items/logos/accruer.png",
+    "preview": "/media/items/previews/accruer.jpg"
+  },
+  "truewind": {
+    "logo": "/media/items/logos/truewind.png",
+    "preview": "/media/items/previews/truewind.jpg"
+  },
+  "xenett": {
+    "logo": "/media/items/logos/xenett.png",
+    "preview": "/media/items/previews/xenett.jpg"
+  },
+  "intuit-accountant-suite": {
+    "logo": "/media/items/logos/intuit-accountant-suite.png",
+    "preview": "/media/items/previews/intuit-accountant-suite.jpg"
+  },
+  "talisman": {
+    "logo": "/media/items/logos/talisman.png",
+    "preview": "/media/items/previews/talisman.jpg"
+  },
+  "anchor": {
+    "logo": "/media/items/logos/anchor.png",
+    "preview": "/media/items/previews/anchor.jpg"
+  },
+  "ignition": {
+    "logo": "/media/items/logos/ignition.png",
+    "preview": "/media/items/previews/ignition.jpg"
+  },
+  "knuula": {
+    "logo": "/media/items/logos/knuula.png",
+    "preview": "/media/items/previews/knuula.jpg"
+  },
+  "accountgroove": {
+    "logo": "/media/items/logos/accountgroove.png",
+    "preview": "/media/items/previews/accountgroove.jpg"
+  },
+  "socket": {
+    "logo": "/media/items/logos/socket.png",
+    "preview": "/media/items/previews/socket.jpg"
+  },
+  "g-accon": {
+    "logo": "/media/items/logos/g-accon.png",
+    "preview": "/media/items/previews/g-accon.jpg"
+  },
+  "amalgam": {
+    "logo": "/media/items/logos/amalgam.png",
+    "preview": "/media/items/previews/amalgam.jpg"
+  },
+  "liveflow": {
+    "logo": "/media/items/logos/liveflow.png",
+    "preview": "/media/items/previews/liveflow.jpg"
+  },
+  "translucent": {
+    "logo": "/media/items/logos/translucent.png",
+    "preview": "/media/items/previews/translucent.jpg"
+  },
+  "wrangler": {
+    "logo": "/media/items/logos/wrangler.png",
+    "preview": "/media/items/previews/wrangler.jpg"
+  },
+  "booker": {
+    "logo": "/media/items/logos/booker.png",
+    "preview": "/media/items/previews/booker.jpg"
+  },
+  "abacor": {
+    "logo": "/media/items/logos/abacor.png",
+    "preview": "/media/items/previews/abacor.jpg"
+  },
+  "ping": {
+    "logo": "/media/items/logos/ping.png",
+    "preview": "/media/items/previews/ping.jpg"
+  },
+  "vinyl": {
+    "logo": "/media/items/logos/vinyl.png",
+    "preview": "/media/items/previews/vinyl.jpg"
+  },
+  "brieff": {
+    "logo": "/media/items/logos/brieff.png",
+    "preview": "/media/items/previews/brieff.jpg"
+  },
+  "contented": {
+    "logo": "/media/items/logos/contented.png",
+    "preview": "/media/items/previews/contented.jpg"
+  },
+  "accountkit": {
+    "logo": "/media/items/logos/accountkit.png",
+    "preview": "/media/items/previews/accountkit.jpg"
+  },
+  "link": {
+    "logo": "/media/items/logos/link.png",
+    "preview": "/media/items/previews/link.jpg"
+  },
+  "kloud-connect": {
+    "logo": "/media/items/logos/kloud-connect.png",
+    "preview": "/media/items/previews/kloud-connect.jpg"
+  },
+  "medial": {
+    "logo": "/media/items/logos/medial.png",
+    "preview": "/media/items/previews/medial.jpg"
+  },
+  "capium": {
+    "logo": "/media/items/logos/capium.png",
+    "preview": "/media/items/previews/capium.jpg"
+  },
+  "brightmanager": {
+    "logo": "/media/items/logos/brightmanager.png",
+    "preview": "/media/items/previews/brightmanager.jpg"
+  },
+  "engager": {
+    "logo": "/media/items/logos/engager.png",
+    "preview": "/media/items/previews/engager.jpg"
+  },
+  "iris-elements": {
+    "logo": "/media/items/logos/iris-elements.png",
+    "preview": "/media/items/previews/iris-elements.jpg"
+  },
+  "appventory": {
+    "logo": "/media/items/logos/appventory.png",
+    "preview": "/media/items/previews/appventory.jpg"
+  },
+  "greatsoft": {
+    "logo": "/media/items/logos/greatsoft.png",
+    "preview": "/media/items/previews/greatsoft.jpg"
+  },
+  "pixie": {
+    "logo": "/media/items/logos/pixie.png",
+    "preview": "/media/items/previews/pixie.jpg"
+  },
+  "glide": {
+    "logo": null,
+    "preview": "/media/items/previews/glide.jpg"
+  },
+  "fyi": {
+    "logo": "/media/items/logos/fyi.png",
+    "preview": "/media/items/previews/fyi.jpg"
+  },
+  "dext": {
+    "logo": "/media/items/logos/dext.png",
+    "preview": "/media/items/previews/dext.jpg"
+  },
+  "hubdoc": {
+    "logo": "/media/items/logos/hubdoc.png",
+    "preview": "/media/items/previews/hubdoc.jpg"
+  },
+  "content-snare": {
+    "logo": "/media/items/logos/content-snare.png",
+    "preview": "/media/items/previews/content-snare.jpg"
+  },
+  "suitefiles": {
+    "logo": "/media/items/logos/suitefiles.png",
+    "preview": "/media/items/previews/suitefiles.jpg"
+  },
+  "collectcue": {
+    "logo": "/media/items/logos/collectcue.png",
+    "preview": "/media/items/previews/collectcue.jpg"
+  },
+  "datamolino": {
+    "logo": "/media/items/logos/datamolino.png",
+    "preview": "/media/items/previews/datamolino.jpg"
+  },
+  "smartvault": {
+    "logo": "/media/items/logos/smartvault.png",
+    "preview": "/media/items/previews/smartvault.jpg"
+  },
+  "a2x": {
+    "logo": "/media/items/logos/a2x.png",
+    "preview": "/media/items/previews/a2x.jpg"
+  },
+  "simpleai-books": {
+    "logo": "/media/items/logos/simpleai-books.png",
+    "preview": "/media/items/previews/simpleai-books.jpg"
+  },
+  "synder": {
+    "logo": "/media/items/logos/synder.png",
+    "preview": "/media/items/previews/synder.jpg"
+  },
+  "saasant-transactions": {
+    "logo": "/media/items/logos/saasant-transactions.png",
+    "preview": "/media/items/previews/saasant-transactions.jpg"
+  },
+  "amaka": {
+    "logo": "/media/items/logos/amaka.png",
+    "preview": "/media/items/previews/amaka.jpg"
+  },
+  "link-my-books": {
+    "logo": "/media/items/logos/link-my-books.png",
+    "preview": "/media/items/previews/link-my-books.jpg"
+  },
+  "paytraqer": {
+    "logo": "/media/items/logos/paytraqer.png",
+    "preview": "/media/items/previews/paytraqer.jpg"
+  },
+  "open-payout": {
+    "logo": "/media/items/logos/open-payout.png",
+    "preview": "/media/items/previews/open-payout.jpg"
+  },
+  "carrytheone": {
+    "logo": "/media/items/logos/carrytheone.png",
+    "preview": "/media/items/previews/carrytheone.jpg"
+  },
+  "centralbook": {
+    "logo": "/media/items/logos/centralbook.png",
+    "preview": "/media/items/previews/centralbook.jpg"
+  },
+  "datasights": {
+    "logo": "/media/items/logos/datasights.png",
+    "preview": "/media/items/previews/datasights.jpg"
+  },
+  "rechound": {
+    "logo": "/media/items/logos/rechound.png",
+    "preview": "/media/items/previews/rechound.jpg"
+  },
+  "joiin": {
+    "logo": "/media/items/logos/joiin.png",
+    "preview": "/media/items/previews/joiin.jpg"
+  },
+  "logicglue": {
+    "logo": "/media/items/logos/logicglue.png",
+    "preview": "/media/items/previews/logicglue.jpg"
+  },
+  "syft": {
+    "logo": "/media/items/logos/syft.png",
+    "preview": "/media/items/previews/syft.jpg"
+  },
+  "bi4cloud": {
+    "logo": "/media/items/logos/bi4cloud.png",
+    "preview": "/media/items/previews/bi4cloud.jpg"
+  },
+  "radiuscore": {
+    "logo": "/media/items/logos/radiuscore.png",
+    "preview": "/media/items/previews/radiuscore.jpg"
+  },
+  "business-importer": {
+    "logo": "/media/items/logos/business-importer.png",
+    "preview": "/media/items/previews/business-importer.jpg"
+  },
+  "flex-financial-reporting": {
+    "logo": "/media/items/logos/flex-financial-reporting.png",
+    "preview": "/media/items/previews/flex-financial-reporting.jpg"
+  },
+  "odatalink": {
+    "logo": "/media/items/logos/odatalink.png",
+    "preview": "/media/items/previews/odatalink.jpg"
+  },
+  "scott-s-add-ins": {
+    "logo": "/media/items/logos/scott-s-add-ins.png",
+    "preview": "/media/items/previews/scott-s-add-ins.jpg"
+  },
+  "tugger": {
+    "logo": "/media/items/logos/tugger.png",
+    "preview": "/media/items/previews/tugger.jpg"
+  },
+  "posttrans-for-xl": {
+    "logo": "/media/items/logos/posttrans-for-xl.png",
+    "preview": "/media/items/previews/posttrans-for-xl.jpg"
+  },
+  "synchub": {
+    "logo": "/media/items/logos/synchub.png",
+    "preview": "/media/items/previews/synchub.jpg"
+  },
+  "connectorly-for-powerbi": {
+    "logo": "/media/items/logos/connectorly-for-powerbi.png",
+    "preview": "/media/items/previews/connectorly-for-powerbi.jpg"
+  },
+  "xo-report": {
+    "logo": "/media/items/logos/xo-report.png",
+    "preview": "/media/items/previews/xo-report.jpg"
+  },
+  "xportmydata": {
+    "logo": "/media/items/logos/xportmydata.png",
+    "preview": "/media/items/previews/xportmydata.jpg"
+  },
+  "onboardme": {
+    "logo": "/media/items/logos/onboardme.png",
+    "preview": "/media/items/previews/onboardme.jpg"
+  },
+  "qwilr": {
+    "logo": "/media/items/logos/qwilr.png",
+    "preview": "/media/items/previews/qwilr.jpg"
+  },
+  "fusesign": {
+    "logo": "/media/items/logos/fusesign.png",
+    "preview": "/media/items/previews/fusesign.jpg"
+  },
+  "signwell": {
+    "logo": "/media/items/logos/signwell.png",
+    "preview": "/media/items/previews/signwell.jpg"
+  },
+  "boma": {
+    "logo": "/media/items/logos/boma.png",
+    "preview": "/media/items/previews/boma.jpg"
+  },
+  "receiptor-ai": {
+    "logo": "/media/items/logos/receiptor-ai.png",
+    "preview": "/media/items/previews/receiptor-ai.jpg"
+  },
+  "akaunting": {
+    "logo": "/media/items/logos/akaunting.png",
+    "preview": "/media/items/previews/akaunting.jpg"
+  },
+  "bigcapital": {
+    "logo": "/media/items/logos/bigcapital.png",
+    "preview": "/media/items/previews/bigcapital.jpg"
+  },
+  "invoice-ninja": {
+    "logo": "/media/items/logos/invoice-ninja.png",
+    "preview": "/media/items/previews/invoice-ninja.jpg"
+  },
+  "erpnext-accounting": {
+    "logo": "/media/items/logos/erpnext-accounting.png",
+    "preview": "/media/items/previews/erpnext-accounting.jpg"
+  },
+  "gnucash": {
+    "logo": "/media/items/logos/gnucash.png",
+    "preview": "/media/items/previews/gnucash.jpg"
+  },
+  "actual-budget": {
+    "logo": "/media/items/logos/actual-budget.png",
+    "preview": "/media/items/previews/actual-budget.jpg"
+  },
+  "solidinvoice": {
+    "logo": "/media/items/logos/solidinvoice.png",
+    "preview": "/media/items/previews/solidinvoice.jpg"
+  }
+}
