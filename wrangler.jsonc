@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "practice-sanderling-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-01-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {"directory":"./dist/client","binding":"ASSETS","run_worker_first":true},
+  "observability":{"enabled":true}
+}

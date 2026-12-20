@@ -1,0 +1,45 @@
+{
+  "name": "practice-sanderling-dir",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Software selection for accounting and bookkeeping practices",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5288 --strictPort",
+    "build": "NODE_ENV=production vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "check": "pnpm test && pnpm build && pnpm typecheck",
+    "preview": "wrangler dev --local --config dist/server/wrangler.json --env \"\" --ip 127.0.0.1 --port 5289 --no-show-interactive-dev-session"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "^1.5.4",
+    "@tanstack/react-router": "1.153.2",
+    "@tanstack/react-start": "1.154.0",
+    "class-variance-authority": "^0.7.1",
+    "fflate": "0.8.4",
+    "hono": "4.11.3",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remixicon": "^4.9.1",
+    "zod": "^4.3.4",
+    "@fontsource-variable/manrope": "^5.2.5",
+    "@fontsource-variable/dm-sans": "^5.2.5"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.17.1",
+    "@cloudflare/workers-types": "^4.20250520.0",
+    "@tailwindcss/vite": "4.1.18",
+    "@types/node": "25.0.3",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "playwright-core": "1.65.2",
+    "tailwindcss": "4.1.18",
+    "tsx": "^4.21.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.0",
+    "vite-tsconfig-paths": "6.0.3",
+    "wrangler": "4.58.0"
+  }
+}
