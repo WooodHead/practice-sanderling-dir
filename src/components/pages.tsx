@@ -239,13 +239,14 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
               {t.fullWorkbook} ({items.length})
             </a>
           ) : (
+            // 免前置登录直接发起结账，按钮文案不带 Google 后缀
             <button
               type="button"
               className="primary plan-cta"
               disabled={busy}
               onClick={() => handleBuy("pro")}
             >
-              {account.loggedIn ? t.buyWorkbook : `${t.buyWorkbook} · Google`}
+              {t.buyWorkbook}
             </button>
           )}
         </article>
