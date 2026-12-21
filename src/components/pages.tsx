@@ -8,6 +8,15 @@ import type { GuideDoc } from "../lib/guides";
 import { usePracticeAccount } from "../lib/account";
 import { trackEvent } from "../lib/telemetry";
 
+// 与主站目录对齐的常规定价及折后价（Pro: WELCOME25 减 25%；Featured: FOUNDER30 减 30%）
+const PRODUCT_ID = "practice-sanderling-dir";
+const PRO_REGULAR_USD = 12;
+const PRO_SALE_USD = 9;
+const FEATURED_REGULAR_USD = 29;
+const FEATURED_SALE_USD = 20.3;
+const fmtUsd = (n: number) => (Number.isInteger(n) ? `$${n}` : `$${n.toFixed(2)}`);
+const ALL_ACCESS_URL = `https://windseed.app/pricing?from=${PRODUCT_ID}`;
+
 export interface MediaCreditRow {
   slug: string;
   name: string;
@@ -187,6 +196,8 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
     }
   }
 
+  const isZh = locale === "zh" || locale === "zh-tw";
+
   return (
     <main className="content detail">
       <Link to="/" className="back">
@@ -199,9 +210,11 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
         <article className="plan-col">
           <div className="plan-body">
             <p className="eyebrow">{t.freeSampleTitle}</p>
-            <strong className="plan-price">$0</strong>
+            <div className="plan-price-row">
+              <strong className="plan-price">$0</strong>
+            </div>
             <p className="muted">
-              {locale === "zh" || locale === "zh-tw" ? "免费下载" : "Free download"}
+              {isZh ? "免费下载" : "Free download"}
             </p>
             <ul className="plan-features">
               <li>{t.wbFeat1}</li>
@@ -218,16 +231,28 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
           </a>
         </article>
 
+        {/* Pro 档：展示原价划线、WELCOME25 自动减 25% 折后价、具体交付物与 14 天退款保障 */}
         <article className="plan-col plan-highlight">
           <div className="plan-body">
-            <p className="eyebrow">{t.fullWorkbook}</p>
-            <strong className="plan-price">$19</strong>
+            <div className="plan-head-row">
+              <p className="eyebrow">{t.fullWorkbook}</p>
+              <span className="promo-pill">WELCOME25 · 25% OFF</span>
+            </div>
+            <div className="plan-price-row">
+              <del className="plan-price-was">{fmtUsd(PRO_REGULAR_USD)}</del>
+              <strong className="plan-price">{fmtUsd(PRO_SALE_USD)}</strong>
+            </div>
             <p className="muted">{t.oneTime}</p>
             <ul className="plan-features">
               <li>{t.wbFeat2}</li>
               <li>{t.wbFeat3}</li>
               <li>{t.wbFeat4}</li>
               <li>{t.wbFeat5}</li>
+              <li>
+                {isZh
+                  ? "14 天退款保障 · 结账前无需先登录账号"
+                  : "14-day refund guarantee · No sign-in needed before checkout"}
+              </li>
             </ul>
           </div>
           {account.active ? (
@@ -239,27 +264,39 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
               {t.fullWorkbook} ({items.length})
             </a>
           ) : (
-            // 免前置登录直接发起结账，按钮文案不带 Google 后缀
+            // 免前置登录直接发起结账，自动应用 WELCOME25
             <button
               type="button"
               className="primary plan-cta"
               disabled={busy}
               onClick={() => handleBuy("pro")}
             >
-              {t.buyWorkbook}
+              {t.buyWorkbook} · {fmtUsd(PRO_SALE_USD)}
             </button>
           )}
         </article>
 
+        {/* Featured 档：展示原价划线、FOUNDER30 自动减 30% 折后价、B2B 交付物与退款保障 */}
         <article className="plan-col">
           <div className="plan-body">
-            <p className="eyebrow">{t.vendorPriorityTitle}</p>
-            <strong className="plan-price">$34</strong>
+            <div className="plan-head-row">
+              <p className="eyebrow">{t.vendorPriorityTitle}</p>
+              <span className="promo-pill promo-pill-ink">FOUNDER30 · 30% OFF</span>
+            </div>
+            <div className="plan-price-row">
+              <del className="plan-price-was">{fmtUsd(FEATURED_REGULAR_USD)}</del>
+              <strong className="plan-price">{fmtUsd(FEATURED_SALE_USD)}</strong>
+            </div>
             <p className="muted">{t.oneTime}</p>
             <ul className="plan-features">
               <li>{t.vendorFeat1}</li>
               <li>{t.vendorFeat2}</li>
               <li>{t.vendorFeat3}</li>
+              <li>
+                {isZh
+                  ? "14 天退款保障 · 未通过审核全额退回"
+                  : "14-day refund guarantee · Full refund if declined"}
+              </li>
             </ul>
           </div>
           <Link
@@ -267,10 +304,31 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
             params={{ _splat: "submit" }}
             className="secondary-btn plan-cta"
           >
-            {t.submitOrClaim}
+            {t.submitOrClaim} · {fmtUsd(FEATURED_SALE_USD)}
           </Link>
         </article>
       </div>
+
+      {/* 无边框浅底 WindSeed 全站通年卡提示区 */}
+      <section className="all-access-band" aria-label="WindSeed All-Access Membership">
+        <div className="all-access-copy">
+          <span className="promo-pill">WELCOME25 · SAVE 57%</span>
+          <h2>WindSeed All-Access Membership — $6.19/mo</h2>
+          <p>
+            {isZh
+              ? "使用 WELCOME25 按年计费（原价 $99/yr · 立省 57% · 解锁价值 $2,548 的 128 款 Pro 产品，包含 PracticeSanderling Pro）。"
+              : "Billed yearly with WELCOME25 ($99/yr regular · Save 57% · unlocks 128 Pro products worth $2,548, including PracticeSanderling Pro)."}
+          </p>
+        </div>
+        <a
+          href={ALL_ACCESS_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="primary all-access-cta"
+        >
+          {isZh ? "查看全站通会员 ↗" : "Explore All-Access ↗"}
+        </a>
+      </section>
 
       {!account.loggedIn && (
         <p className="auth-note">
@@ -664,8 +722,8 @@ export function PolicyPage({
     refund: {
       title: t.refund,
       paragraphs: [
-        "Because the Pro procurement workbook ($19) is immediately downloadable, refunds are handled on a case-by-case basis within 14 days if the workbook fails to open or differs materially from the described contents.",
-        "Vendor priority reviews ($34) cover editorial review processing and may be refunded if a listing is declined prior to publication.",
+        "Because the Pro procurement workbook ($12 regular, $9 with WELCOME25) is immediately downloadable, refunds are handled within 14 days if the workbook fails to open or differs materially from the described contents.",
+        "Vendor priority reviews ($29 regular, $20.30 with FOUNDER30) cover editorial review processing and are refunded in full within 14 days if a listing is declined prior to publication.",
       ],
     },
   }[kind];

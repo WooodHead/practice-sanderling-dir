@@ -1034,12 +1034,55 @@ button {
 }
 
 .plan-price {
-  display: block;
+  display: inline-block;
   font-family: "Manrope Variable", sans-serif;
   font-size: 46px;
   line-height: 1.05;
   color: var(--ink);
+  margin: 0;
+}
+
+/* 优惠标签、划线原价与无边框全站通年卡横幅 */
+.plan-head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.plan-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
   margin: 8px 0 4px;
+}
+
+.plan-price-was {
+  font-family: "Manrope Variable", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.promo-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.promo-pill-ink {
+  background: var(--header);
 }
 
 .plan-features {
@@ -1055,6 +1098,43 @@ button {
 .plan-cta {
   width: 100%;
   margin-top: auto;
+  white-space: nowrap;
+}
+
+.all-access-band {
+  margin: 26px 0 18px;
+  padding: 24px 28px;
+  background: var(--rail);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.all-access-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  max-width: 680px;
+}
+
+.all-access-copy h2 {
+  margin: 0;
+  font-size: 20px;
+  color: var(--ink);
+}
+
+.all-access-copy p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.all-access-cta {
+  white-space: nowrap;
 }
 
 .auth-note {

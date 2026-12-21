@@ -336,7 +336,10 @@ export function createApi() {
       return c.json({ ok: false, error: "Sign in with Google required" }, 401);
     }
     if (!overview.active) {
-      return c.json({ ok: false, error: "Unlock Pro ($19) to download the full workbook" }, 403);
+      return c.json(
+        { ok: false, error: "Unlock Pro ($12 regular, $9 with WELCOME25) to download the full workbook" },
+        403,
+      );
     }
     const seats = Number(c.req.query("seats") ?? 8);
     const clients = Number(c.req.query("clients") ?? 150);
